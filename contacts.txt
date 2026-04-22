@@ -1,0 +1,17 @@
+Alice Smith,alice@example.com,0987654321
+Anandu,anandu@gmail.com,5372756243
+anuuuu,fouziya@.com,6767676767
+Aswin,aswin@gmail.com,6488299780
+Bob Johnson,bob@company.com,1112223333
+Carol White,carol@company.com,4445556666
+David Brown,david@example.com,7778889999
+Don,don@gmail.com,3456789012
+Eve Davis,eve@example.com,6665554444
+Frank Miller,frank@example.com,3334445555
+Grace Wilson,grace@example.com,2223334444
+Hannah Clark,hannah@example.com,5556667777
+Ian Lewis,ian@example.com,8889990000
+John Doe,john@example.com,1234567890
+Nirmal Mohan,nirmal@gmail.com,9037837660
+ziyanboo,ziyan@gmail.com,1234432112
+nirmal mohan,nirmal123@gmail.com,9999888876
